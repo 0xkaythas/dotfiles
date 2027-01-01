@@ -16,14 +16,15 @@ A fully keyboard-driven, cohesive Wayland rice styled in the **Everforest Dark M
 | `Mod + Shift + H / L` | Move window column left / right |
 | `Mod + R` | Cycle column width presets (`1/3` -> `1/2` -> `2/3`) |
 | `Mod + F` | Maximize column width |
-| `Win + -` | Toggle floating dropdown terminal with **Zellij** (Scratchpad) |
-| `Win + Shift + -` | Toggle floating scratchpad state for any active window |
+| `Mod + Grave` (`Win + ~`) | Toggle floating dropdown terminal with **Zellij** (Scratchpad) |
+| `Mod + Shift + Grave` (`Win + Shift + ~`) | Toggle floating scratchpad state for any active window |
 | `Mod + Alt + V` | Clipboard history (**Cliphist + Fuzzel**) |
 | `Mod + Alt + L` | Lock screen (**Swaylock-effects** with live blur & clock) |
 | `Print` / `Ctrl + Print` | Area / full-screen screenshot (saved to `~/Pictures/Screenshots`) |
 | `Mod + Shift + E` | Exit Niri session |
 
 ---
+
 
 ## 🚀 Terminal, Navigation & Workflow (Fish + TUI)
 
