@@ -35,6 +35,8 @@ if status is-interactive
     alias weather-full="curl -s 'wttr.in'"
     alias gpu-int="sudo envycontrol -s integrated"
     alias gpu-hyb="sudo envycontrol -s hybrid"
+    alias lab="ssh -p 22220 black@localhost"
+    alias lab-up="nohup quickemu --vm ~/VMs/archlinux-latest.conf >/dev/null 2>&1 & disown"
 
     function sc
         set query (string join " " $argv)
