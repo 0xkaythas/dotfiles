@@ -28,4 +28,19 @@ if status is-interactive
     alias cat="bat"
     alias lg="lazygit"
     alias v="nvim"
+    alias youtube="ytfzf"
+    alias helpme="bat ~/dotfiles/README.md"
+    alias stack="bat ~/dotfiles/STACK.md"
+    function sc
+        set query (string join " " $argv)
+        set choices (yt-dlp "scsearch20:$query" --flat-playlist --print "%(title)s [%(uploader)s] ### %(webpage_url)s" 2>/dev/null | fzf --multi --prompt=" ❯ " --delimiter=" ### " --with-nth=1)
+        if test -n "$choices"
+            set urls
+            for line in $choices
+                set -a urls (string split " ### " "$line")[2]
+            end
+            echo ""
+            mpv --no-video --msg-level=all=no,statusline=status --term-status-msg='▶ ${media-title}  [${time-pos}/${duration}]  [${audio-params/samplerate}Hz]  vol:${volume}%' $urls
+        end
+    end
 end
