@@ -727,4 +727,8 @@ layer-rule {
     match namespace="^wallpaper$"
     place-within-backdrop true
 }
+cursor {
+    xcursor-theme "Bibata-Modern-Classic"
+    xcursor-size 24
+}
 
