@@ -1,73 +1,83 @@
 # 🌲 Arch Linux + Niri — Everforest Geek Setup
 
-Повністю клавіатурний сетап у палітрі **Everforest**, зібраний через `gnu stow`.
+A fully keyboard-driven, cohesive Wayland rice styled in the **Everforest Dark Medium** palette and managed via `gnu stow`.
 
 ---
 
-## ⌨️ Керування вікнами та системою (Niri)
+## ⌨️ Window & System Management (Niri)
 
-| Комбінація | Дія |
+| Keybinding | Action |
 | :--- | :--- |
-| `Mod + T` | Відкрити термінал (**Alacritty**) |
-| `Mod + D` | Лаунчер програм (**Fuzzel**) |
-| `Mod + O` | Огляд усіх скролюючих стрічок вікон (**Overview** із розмитим фоном) |
-| `Mod + Q` | Закрити активне вікно |
-| `Mod + H / J / K / L` | Переміщення фокусу між вікнами та воркспейсами |
-| `Mod + Shift + H / L` | Пересунути вікно вліво / вправо |
-| `Mod + R` | Змінити ширину колонки (1/3 -> 1/2 -> 2/3) |
-| `Mod + F` | Розгорнути вікно на всю ширину |
-| `Win + -` | Викликати / сховати випадаючий термінал із **Zellij** (Scratchpad) |
-| `Win + Shift + -` | Зробити будь-яке поточне вікно плаваючим скретчпадом |
-| `Mod + Alt + V` | Історія буфера обміну (**Cliphist + Fuzzel**) |
-| `Mod + Alt + L` | Заблокувати екран (**Swaylock-effects** із розмиттям) |
-| `Print` / `Ctrl + Print` | Скріншот області / всього екрана (`~/Pictures/Screenshots`) |
-| `Mod + Shift + E` | Вийти з сесії Niri |
+| `Mod + T` | Open terminal (**Alacritty**) |
+| `Mod + D` | Application launcher (**Fuzzel**) |
+| `Mod + O` | Scrollable workspace **Overview** (with blurred wallpaper backdrop) |
+| `Mod + Q` | Close active window |
+| `Mod + H / J / K / L` | Focus windows and workspaces |
+| `Mod + Shift + H / L` | Move window column left / right |
+| `Mod + R` | Cycle column width presets (`1/3` -> `1/2` -> `2/3`) |
+| `Mod + F` | Maximize column width |
+| `Win + -` | Toggle floating dropdown terminal with **Zellij** (Scratchpad) |
+| `Win + Shift + -` | Toggle floating scratchpad state for any active window |
+| `Mod + Alt + V` | Clipboard history (**Cliphist + Fuzzel**) |
+| `Mod + Alt + L` | Lock screen (**Swaylock-effects** with live blur & clock) |
+| `Print` / `Ctrl + Print` | Area / full-screen screenshot (saved to `~/Pictures/Screenshots`) |
+| `Mod + Shift + E` | Exit Niri session |
 
 ---
 
-## 🚀 Термінал, навігація та файли (Fish + TUI)
+## 🚀 Terminal, Navigation & Workflow (Fish + TUI)
 
-| Команда / Клавіша | Інструмент | Що робить |
+| Command / Key | Tool | Description |
 | :--- | :--- | :--- |
-| `Alt + C` | **fzf + fd + eza** | Швидкий стрибок у підпапку з живим прев'ю дерева файлів |
-| `Ctrl + T` | **fzf** | Вставити шлях до будь-якого файлу прямо в рядок команди |
-| `Ctrl + R` | **Atuin** | Пошук по всій історії команд (SQLite база) |
-| `zi` або `z <назва>` | **Zoxide** | Розумний перехід у найпопулярніші папки по всьому диску |
-| `y` | **Yazi** | Консольний файловий менеджер із прев'ю фото/PDF (`q` — вихід у поточну папку) |
-| `v` | **LazyVim** | Повноцінна IDE у терміналі на базі Neovim |
-| `lg` | **Lazygit** | Візуальний клієнт для Git |
-| `ls` / `ll` | **eza** | Сучасний вивід списку файлів з іконками та статусом Git |
-| `cat <файл>` | **bat** | Перегляд файлів із підсвіткою синтаксису |
-| `tldr <команда>` | **tealdeer** | Короткі практичні приклади використання будь-якої команди |
-| `helpme` / `stack` | **glow** | Відкрити цю шпаргалку / паспорт системи |
+| `Alt + C` | **fzf + fd + eza** | Fuzzy jump into subdirectories with live tree preview |
+| `Ctrl + T` | **fzf** | Insert fuzzy-matched file path into command line |
+| `Ctrl + R` | **Atuin** | Search full SQLite command history |
+| `zi` / `z <dir>` | **Zoxide** | Smart directory jumper based on frecency |
+| `y` | **Yazi** | Terminal file manager with media/PDF previews (`q` quits into current dir) |
+| `v` | **LazyVim** | Full-featured Neovim IDE setup |
+| `lg` | **Lazygit** | Terminal UI for Git |
+| `ls` / `ll` | **eza** | Modern `ls` replacement with icons and Git status |
+| `cat <file>` | **bat** | Syntax-highlighted file viewer |
+| `tldr <cmd>` | **tealdeer** | Concise, practical command examples |
+| `helpme` / `stack` | **glow** | Render this cheatsheet or the hardware/software stack in terminal |
 
 ---
 
-## 🎵 Медіа, побут та утиліти
+## 🎵 Media, Utilities & System Control
 
-| Команда | Інструмент | Що робить |
+| Command | Tool | Description |
 | :--- | :--- | :--- |
-| `sc <запит>` | **yt-dlp + fzf + mpv** | Пошук і стрімінг музики з **SoundCloud** (`Tab` — черга, `Space` — пауза, `>/<` — треки) |
-| `youtube <запит>` | **ytfzf + mpv** | Пошук і перегляд **YouTube** без реклами |
-| `cava` | **Cava** | Живий консольний аудіо-візуалізатор (еквалайзер) |
-| `wall <файл>` | **awww + swaybg** | Змінити шпалери та автоматично згенерувати розмитий фон для `Mod + O` |
-| `weather` / `weather-full` | **curl + wttr.in** | Погода в один рядок / детальний ASCII-прогноз на 3 дні |
-| `gpu-int` / `gpu-hyb` | **EnvyControl** | Перемикання відеокарти на вбудовану Intel (батарея) або гібридну RTX 4050 |
-| `aichat` | **AIChat** | Консольний AI-помічник |
-| `newsboat` | **Newsboat** | Консольний читач RSS-стрічок |
-| `up` | **yay + tealdeer** | Повне оновлення системи (зі снепшотом Btrfs) та кешу довідок |
+| `sc <query>` | **yt-dlp + fzf + mpv** | Search & stream **SoundCloud** in CLI (`Tab` queue, `Space` pause, `>/<` tracks) |
+| `youtube <query>` | **ytfzf + mpv** | Ad-free **YouTube** search & playback |
+| `cava` | **Cava** | Live terminal audio visualizer in Everforest gradient |
+| `wall <image>` | **awww + swaybg** | Set wallpaper and auto-generate blurred backdrop for `Mod + O` |
+| `weather` / `weather-full` | **curl + wttr.in** | One-line weather / 3-day ASCII forecast |
+| `gpu-int` / `gpu-hyb` | **EnvyControl** | Switch GPU mode between integrated Intel (battery) and hybrid RTX 4050 |
+| `aichat` | **AIChat** | Terminal AI assistant |
+| `newsboat` | **Newsboat** | Terminal RSS feed reader |
+| `up` | **yay + tealdeer** | Full system upgrade (with Btrfs snapshot) & `tldr` cache update |
 
 ---
 
-## 🧩 Мультиплексор та системний моніторинг
+## 🧩 Multiplexer & System Monitoring
 
-* **`zellij`** — панелі та вкладки: `Alt + n` (нова панель), `Alt + h/j/k/l` (перехід), `Ctrl + p` -> `d` (відключитися).
-* **`btop`** / **`btm`** — моніторинг CPU, RAM, дисків.
-* **`nvtop`** — моніторинг відеокарт NVIDIA RTX 4050 та Intel UHD.
-* **`pulsemixer`** — мікшер звуку (клік по гучності у Waybar).
-* **`bluetui`** — керування Bluetooth.
-* **`dust`** — візуальний аналізатор місця на диску.
-* **`bandwhich`** — моніторинг мережевого трафіку (`sudo bandwhich`).
-* **`gping <хост>`** — графік пінгу в реальному часі.
-* **`cbonsai -l -i`** / **`tty-clock -c -C 2`** — релакс-бонсай / консольний годинник.
+* **`zellij`** — Terminal multiplexer: `Alt + n` (new pane), `Alt + h/j/k/l` (navigate), `Ctrl + p` -> `d` (detach session).
+* **`btop`** / **`btm`** — Interactive CPU, RAM, and disk resource monitors.
+* **`nvtop`** — Live GPU monitor for NVIDIA RTX 4050 and Intel UHD.
+* **`pulsemixer`** — PipeWire TUI audio mixer (also triggered by clicking volume on Waybar).
+* **`bluetui`** — Terminal Bluetooth manager.
+* **`dust`** — Visual disk usage analyzer.
+* **`bandwhich`** — Real-time per-process network bandwidth monitor (`sudo bandwhich`).
+* **`gping <host>`** — Live ping latency graph.
+* **`cbonsai -l -i`** / **`tty-clock -c -C 2`** — Endless ASCII bonsai tree / minimalist terminal clock.
+
+---
+
+## 📦 Installation & Deployment
+
+```fish
+git clone https://github.com/0xkaythas/dotfiles ~/dotfiles
+cd ~/dotfiles
+stow niri fish alacritty nvim atuin waybar starship fuzzel fastfetch swaylock cava
+```
 
