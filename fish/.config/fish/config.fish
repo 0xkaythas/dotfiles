@@ -31,6 +31,11 @@ if status is-interactive
     alias youtube="ytfzf"
     alias helpme="bat ~/dotfiles/README.md"
     alias stack="bat ~/dotfiles/STACK.md"
+    alias weather="curl -s 'wttr.in/?format=3'"
+    alias weather-full="curl -s 'wttr.in'"
+    alias gpu-int="sudo envycontrol -s integrated"
+    alias gpu-hyb="sudo envycontrol -s hybrid"
+
     function sc
         set query (string join " " $argv)
         set choices (yt-dlp "scsearch20:$query" --flat-playlist --print "%(title)s [%(uploader)s] ### %(webpage_url)s" 2>/dev/null | fzf --multi --prompt=" ❯ " --delimiter=" ### " --with-nth=1)
