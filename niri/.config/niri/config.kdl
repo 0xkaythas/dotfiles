@@ -282,6 +282,7 @@ spawn-at-startup "wl-paste" "--type" "image" "--watch" "cliphist" "store"
 spawn-at-startup "waybar"
 spawn-at-startup "mako"
 spawn-at-startup "swww-daemon"
+spawn-at-startup "swayidle" "-w" "timeout" "1800" "swaylock -f" "timeout" "2500" "niri msg action power-off-monitors" "before-sleep" "swaylock -f"
 
 
 // To run a shell command (with variables, pipes, etc.), use spawn-sh-at-startup:
@@ -373,6 +374,7 @@ binds {
 	    Mod+Shift+Space { switch-layout "prev"; }
       Mod+Alt+V { spawn "sh" "-c" "cliphist list | fuzzel --dmenu --with-nth 2 | cliphist decode | wl-copy"; }
       Mod+Shift+S { screenshot; }
+      Mod+Alt+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
 
       	
 
@@ -716,3 +718,13 @@ binds {
     // moving the mouse or pressing any other key.
     Mod+Shift+P { power-off-monitors; }
 }
+window-rule {
+    geometry-corner-radius 8
+    clip-to-geometry true
+}
+
+layer-rule {
+    match namespace="^wallpaper$"
+    place-within-backdrop true
+}
+
