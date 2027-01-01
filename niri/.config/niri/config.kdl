@@ -281,8 +281,9 @@ spawn-at-startup "wl-paste" "--type" "text" "--watch" "cliphist" "store"
 spawn-at-startup "wl-paste" "--type" "image" "--watch" "cliphist" "store"
 spawn-at-startup "waybar"
 spawn-at-startup "mako"
-spawn-at-startup "awww-daemon"
+spawn-at-startup "awww-daemon" "--namespace" "desktop"
 spawn-at-startup "swaybg" "-i" "/home/kaythas/Pictures/wall-blur.jpg"
+
 
 
 // To run a shell command (with variables, pipes, etc.), use spawn-sh-at-startup:

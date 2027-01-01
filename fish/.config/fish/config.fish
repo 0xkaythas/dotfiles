@@ -43,4 +43,15 @@ if status is-interactive
             mpv --no-video --msg-level=all=no,statusline=status --term-status-msg='▶ ${media-title}  [${time-pos}/${duration}]  [${audio-params/samplerate}Hz]  vol:${volume}%' $urls
         end
     end
+    function wall
+        if test -z "$argv[1]"
+            echo "Використання: wall <шлях_до_картинки>"
+            return 1
+        end
+        set img (realpath "$argv[1]")
+        magick "$img" -blur 0x25 -fill black -colorize 35% ~/Pictures/wall-blur.jpg
+        awww img --namespace desktop "$img" --transition-type grow --transition-fps 60
+        pkill swaybg
+        nohup swaybg -i ~/Pictures/wall-blur.jpg >/dev/null 2>&1 & disown
+    end
 end
