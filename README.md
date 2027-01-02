@@ -82,3 +82,18 @@ cd ~/dotfiles
 stow niri fish alacritty nvim atuin waybar starship fuzzel fastfetch swaylock cava
 ```
 
+
+## 🖱 Hardware Gestures (LogiOps / MX Master 4)
+
+- **Thumb Haptic Panel (`0x01a0`) + Up / Down**: Switch Niri workspaces (`Mod + Alt + PageUp / PageDown`, `allow-inhibiting=false`)
+- **Thumb Haptic Panel + Left / Right**: Focus Niri columns (`Mod + Alt + Left / Right`, `allow-inhibiting=false`)
+- **Thumb Haptic Panel Click**: Toggle workspace **Overview** (`Mod + Alt + O`)
+- **Config**: `logiops/etc/logid.cfg` -> `/etc/logid.cfg`
+
+## 🧪 Security Lab (QEMU / KVM + Quickemu)
+
+| Command | Description |
+| :--- | :--- |
+| `lab` | Connect to encrypted `[blackarch]` VM via SSH (`port 22220`) |
+| `lab-up` | Boot VM headless in background (`quickemu`) |
+| `lab-gui` | Launch VM in **Spicy** viewer with `spectrwm` (`Mod4`) & `spice-vdagent` |
