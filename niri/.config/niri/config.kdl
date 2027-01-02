@@ -380,6 +380,13 @@ binds {
       Mod+Alt+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
       Mod+Grave { spawn "niri-scratchpad" "target" "--spawn" "alacritty --class geek-term -e zellij attach -c geek" "appid" "geek-term"; }
       Mod+Shift+Grave { spawn "niri-scratchpad" "create" "1" "--as-float"; }
+      Mod+Alt+O         allow-inhibiting=false { toggle-overview; }
+      Mod+Alt+Page_Up   allow-inhibiting=false { focus-workspace-up; }
+      Mod+Alt+Page_Down allow-inhibiting=false { focus-workspace-down; }
+      Mod+Alt+Left      allow-inhibiting=false { focus-column-left; }
+      Mod+Alt+Right     allow-inhibiting=false { focus-column-right; }
+  
+
 
 
     // "Mod" is a special modifier equal to Super when running on a TTY, and to Alt
@@ -741,4 +748,9 @@ window-rule {
     default-window-height { proportion 0.7; }
 }
 workspace "stash" {}
+
+window-rule {
+    match app-id="^spicy$"
+    block-out-from "screencast"
+}
 
