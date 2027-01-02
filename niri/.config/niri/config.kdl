@@ -378,8 +378,8 @@ binds {
       Mod+Alt+V { spawn "sh" "-c" "cliphist list | fuzzel --dmenu --with-nth 2 | cliphist decode | wl-copy"; }
       Mod+Shift+S { screenshot; }
       Mod+Alt+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
-      Mod+Grave { spawn "niri-scratchpad" "target" "--animations" "--spawn" "alacritty --class geek-term -e fish -c 'zellij attach -c geek'" "appid" "geek-term"; }
-      Mod+Shift+Grave { spawn "niri-scratchpad" "create" "1" "--as-float"; }     	
+      Mod+Grave { spawn "niri-scratchpad" "target" "--spawn" "alacritty --class geek-term -e zellij attach -c geek" "appid" "geek-term"; }
+      Mod+Shift+Grave { spawn "niri-scratchpad" "create" "1" "--as-float"; }
 
 
     // "Mod" is a special modifier equal to Super when running on a TTY, and to Alt
@@ -740,4 +740,5 @@ window-rule {
     default-column-width { proportion 0.7; }
     default-window-height { proportion 0.7; }
 }
+workspace "stash" {}
 

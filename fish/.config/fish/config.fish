@@ -37,6 +37,7 @@ if status is-interactive
     alias gpu-hyb="sudo envycontrol -s hybrid"
     alias lab="ssh -p 22220 black@localhost"
     alias lab-up="nohup quickemu --vm ~/VMs/archlinux-latest.conf >/dev/null 2>&1 & disown"
+    alias lab-gui="quickemu --vm ~/VMs/archlinux-latest.conf"
 
     function sc
         set query (string join " " $argv)
